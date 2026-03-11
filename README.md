@@ -198,3 +198,4 @@ How you use it is your responsibility:
 - Make sure your campaigns comply with laws such as CAN‑SPAM, GDPR, and local anti‑spam regulations.
 - Respect the terms of service of your SMTP provider and email service.
 - Always obtain consent from recipients where required.
+
